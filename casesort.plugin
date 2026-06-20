@@ -1,0 +1,8 @@
+[Plugin]
+Loader=python3
+Module=casesort
+IAge=3
+Name=Sort (Case Sensitive)
+Description=Sorts lines case-sensitively (uppercase before lowercase).
+Authors=Custom
+Builtin=false
